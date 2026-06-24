@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Env
+.venv/
+venv/
+env/
+
+# Environment
+.env
+*.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs (运行产出)
+outputs/dossiers/
+outputs/screening/
+outputs/deep_dive/
+outputs/debates/
+outputs/decisions/
+
+# Data
+data/
+*.db
+*.sqlite
+
+# Poetry
+poetry.lock

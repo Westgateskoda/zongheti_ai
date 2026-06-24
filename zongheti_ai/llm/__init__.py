@@ -1,0 +1,1 @@
+"""LLM 层：工厂模式，支持 mock / openai / ollama 三种后端."""

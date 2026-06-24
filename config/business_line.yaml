@@ -1,0 +1,12 @@
+# 产业方向切换配置
+# 修改 industry 字段即可切换，重启系统生效
+# 可选值: sports_complex | ai_complex | wellness_complex
+# 无需改动任何 Python 代码
+
+industry: "sports_complex"
+
+# 各产业方向显示名称（供 UI 展示）
+display_names:
+  sports_complex: "体育综合体"
+  ai_complex: "AI 综合体"
+  wellness_complex: "康养综合体"

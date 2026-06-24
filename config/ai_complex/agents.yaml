@@ -1,0 +1,18 @@
+# ============================================================
+# AI 综合体 · Agent 角色定义（扩展模板）
+# 复制此目录结构即可新增产业方向
+# 修改各 Agent 的 role/goal/backstory 后即生效
+# ============================================================
+
+agents:
+  - role: "前期拓展经理"
+    goal: "收集目标 AI 综合体的全面资料，输出结构化项目档案（TODO: 替换为 AI 产业相关文案）"
+    backstory: "TODO: 请填入 AI 综合体前期拓展经理的角色故事"
+    verbose: true
+    allow_delegation: false
+
+  - role: "权属尽调员"
+    goal: "核查目标项目的权属清晰度（TODO: 替换为 AI 产业相关文案）"
+    backstory: "TODO: 请填入 AI 综合体权属尽调员的角色故事"
+    verbose: true
+    allow_delegation: false
