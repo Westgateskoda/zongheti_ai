@@ -68,7 +68,7 @@ def _load_knowledge_sources(role: str, industry: str) -> list[StringKnowledgeSou
 
     sources: list[StringKnowledgeSource] = []
     for ext in ("*.txt", "*.md"):
-        for file_path in knowledge_dir.glob(ext):
+        for file_path in knowledge_dir.rglob(ext):
             try:
                 content = file_path.read_text(encoding="utf-8")
                 if content.strip():

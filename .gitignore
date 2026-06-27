@@ -39,3 +39,7 @@ data/
 
 # Poetry
 poetry.lock
+
+# 外部知识库 git 元数据（克隆的第三方仓库）
+knowledge/*/*/.git/
+knowledge/*/*/.gitignore
